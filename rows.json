@@ -1,0 +1,22 @@
+{
+ "mms-x2-elite": {
+  "file": "mms-300m-fp16-x2-elite-qairt250.zip",
+  "sha256": "30572c4c2956b5e6a041bc28737ced6baa64e10e9e259c56a65921eeb71f9bb2",
+  "zip_bytes": 643927460
+ },
+ "mms-x-elite": {
+  "file": "mms-300m-fp16-x-elite-qairt250.zip",
+  "sha256": "2d51805a87601a5d93db89c7e5ce75028dfd38755c5ee451bfe74ce88356a019",
+  "zip_bytes": 643472806
+ },
+ "speaker-id-npu-x2-elite": {
+  "file": "speaker-id-npu-x2-elite-qairt250.zip",
+  "sha256": "16bd7bfa38522405b938b392e93b71b38ea9d90b1fd78b444858b4841636ce2a",
+  "zip_bytes": 109853171
+ },
+ "speaker-id-npu-x-elite": {
+  "file": "speaker-id-npu-x-elite-qairt250.zip",
+  "sha256": "b4f60ec087a730901be1b6062dde57d6f352f3a88b993a61d8b350b40b17905b",
+  "zip_bytes": 102169071
+ }
+}

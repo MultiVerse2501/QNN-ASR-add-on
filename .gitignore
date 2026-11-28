@@ -1,0 +1,3 @@
+# Model bundles are release assets, not repository blobs (~1.5 GB).
+# Upload the zips from bundles/ as GitHub Release assets when publishing.
+bundles/*.zip
